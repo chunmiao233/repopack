@@ -1,0 +1,24 @@
+[package]
+name = "repopack"
+version = "1.0.0"
+license = "MIT"
+edition = "2021"
+
+[lib]
+name = "repopack"
+path = "src/lib.rs"
+
+[[bin]]
+name = "repopack"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+ignore = "0.4"
+tiktoken-rs = "0.5"
+
+[dev-dependencies]
+assert_cmd = "2.0"
+roxmltree = "0.20"
+tempfile = "3"
